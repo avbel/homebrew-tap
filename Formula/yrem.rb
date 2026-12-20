@@ -1,24 +1,24 @@
 class Yrem < Formula
   desc "Remote-only CLI and MCP server for yantrikdb-server"
   homepage "https://github.com/avbel/yrem"
-  version "0.10.0"
+  version "0.11.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/avbel/yrem/releases/download/v#{version}/yrem-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "72030338ebd5a9b189f4fb1aed48f79032eb6c1d649e1c43ee41bfaf0b1c84f4"
+      sha256 "ab698378698358919f22cc6a68b89f9b00b59fedd074e4272f91cffe16f83711"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/avbel/yrem/releases/download/v#{version}/yrem-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e9805be150e4f5058b2335e112967118392687b7b21cf88f5ef86caf895c9ada"
+      sha256 "ed2d6be49eeca740d88445d0e449f6ea5f48a428fcf404976a10850cacdc2a3a"
     end
     on_arm do
       url "https://github.com/avbel/yrem/releases/download/v#{version}/yrem-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "f70f273bf7bcbf3f9db8bdc191f93dd4bf98b1596477346d17d97c4c4f32f86d"
+      sha256 "431bcdbcd4f1f86c3054a7c30fc925a5a6599e1ce67cdc4dd08bd04a29ab6bb2"
     end
   end
 
