@@ -1,6 +1,6 @@
 cask "vaultkeeper" do
-  version "0.11.2"
-  sha256 "a2267755bdcacb301bef8610a726c568b655f624c89b4ae4fb1aacc3b54fe57c"
+  version "0.12.0"
+  sha256 "95d4f180db63e9f39f384fecb9b55221f6e22b00bb87e5fbb618cfbe7248b9a9"
 
   url "https://github.com/avbel/vaultkeeper/releases/download/v#{version}/Vaultkeeper-v#{version}-arm64.app.zip"
   name "Vaultkeeper"
