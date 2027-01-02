@@ -1,7 +1,7 @@
 class Vaultkeeper < Formula
   desc "Bitwarden-compatible password manager for the desktop"
   homepage "https://github.com/avbel/vaultkeeper"
-  version "0.12.3"
+  version "0.12.4"
   license "GPL-3.0-only"
 
   depends_on :linux
@@ -9,11 +9,11 @@ class Vaultkeeper < Formula
   on_linux do
     on_intel do
       url "https://github.com/avbel/vaultkeeper/releases/download/v#{version}/vaultkeeper-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6e48ae46399428e6f454370d442dd8ebf4fe471d4b456e6407e65bc2ab3a4bd3"
+      sha256 "d2e0f902e23cbc43e8c5e3a55b83df2eabedfe84f0ef3b84e837522f3f929534"
     end
     on_arm do
       url "https://github.com/avbel/vaultkeeper/releases/download/v#{version}/vaultkeeper-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "99a39978867e6f3c170b8e041c9508129d400ea6eeb9ae2d7d2f014ab70ecdb8"
+      sha256 "3d4aadb783932ae93a454936181e87125ab939155c67ad2cd6800716e30affef"
     end
   end
 
